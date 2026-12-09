@@ -12,6 +12,10 @@
       <excludeFolder url="file://$MODULE_DIR$/wndb_re_re" />
       <excludeFolder url="file://$MODULE_DIR$/wndbxx" />
       <excludeFolder url="file://$MODULE_DIR$/wndbxx_compat" />
+      <excludeFolder url="file://$MODULE_DIR$/wndb_base" />
+      <excludeFolder url="file://$MODULE_DIR$/wndb_compat_base" />
+      <excludeFolder url="file://$MODULE_DIR$/wndb_compat_plus" />
+      <excludeFolder url="file://$MODULE_DIR$/wndb_plus" />
     </content>
   </component>
 </module>
