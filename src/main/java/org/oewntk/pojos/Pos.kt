@@ -21,10 +21,11 @@ enum class Pos(
     NOUN('n', "noun", "noun"),
     VERB('v', "verb", "verb"),
     ADJ('a', "adj", "adjective"),
-    ADV('r', "adv", "adverb");
+    ADV('r', "adv", "adverb"),
+    NAME('e', "name", "name");
 
     init {
-        assert(id == 'n' || id == 'v' || id == 'a' || id == 'r')
+        assert(id == 'n' || id == 'v' || id == 'a' || id == 'r' || id == 'e')
     }
 
     /**

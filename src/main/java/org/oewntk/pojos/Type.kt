@@ -24,7 +24,8 @@ enum class Type(
     VERB('v', "verb", "verb", Pos.VERB),
     ADJHEAD('a', "adj_head", "adjective", Pos.ADJ),
     ADV('r', "adv", "adverb", Pos.ADV),
-    ADJSAT('s', "adj_sat", "adjective satellite", Pos.ADJ);
+    ADJSAT('s', "adj_sat", "adjective satellite", Pos.ADJ),
+    NAME('e', "name", "name", Pos.NAME);
 
     private val id: Char
     private val name2: String
@@ -32,7 +33,7 @@ enum class Type(
     private val pos: Pos
 
     init {
-        assert(id == 'n' || id == 'v' || id == 'a' || id == 'r' || id == 's')
+        assert(id == 'n' || id == 'v' || id == 'a' || id == 'r' || id == 's' || id == 'e')
         this.id = id
         this.name2 = name2
         this.description = description
