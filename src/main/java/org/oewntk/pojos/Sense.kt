@@ -51,7 +51,8 @@ class Sense(
                 val type = sensekey.type
                 val lemma = sensekey.lemma
                 val sensenum = fields[2].toInt()
-                val synsetId = SynsetId(type.toPos(), fields[1].toLong())
+                val offset = fields[1].toLong()
+                val synsetId = SynsetId(type.toPos(), offset)
 
                 // parse tag/lexid
                 val tagCnt = fields[3].toInt()
