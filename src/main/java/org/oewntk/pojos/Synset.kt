@@ -103,7 +103,7 @@ class Synset private constructor(
                 fieldPointer++
 
                 // relations
-                val relations = if (relationCount == 0) null else {
+                val relations = if (relationCount > 0) {
                     Array(relationCount) {
 
                         // read data
@@ -131,7 +131,7 @@ class Synset private constructor(
                             Relation(relationType, synsetId, toId)
                         }
                     }
-                }
+                } else null
 
                 // frames
                 var frames: Array<VerbFrameRef>? = null
