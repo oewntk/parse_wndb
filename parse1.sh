@@ -50,10 +50,10 @@ if [ ! -e "${jar}" ]; then
     echo "Non existing uber jar" >&2
     exit 1
     fi
-  ln -s "target/${jar}"
+  ln -s "target/${jar}" .
   fi
 if [ ! -e "${jar}" ]; then
   echo "Non existing uber jar" >&2
   exit 2
   fi
-java -ea -cp "${jar}" org.oewntk.parse.DataParser1 "${INDIR}" ${POS} "${OFS}"
+java -ea -cp "${jar}" org.oewntk.parse.DataParser1 "${INDIR}" "${POS}" "${OFS}"
